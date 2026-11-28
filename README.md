@@ -1,8 +1,27 @@
 # LocalDrop
 
-LocalDrop is a peer-to-peer (P2P) file transfer and real-time data sharing web application designed for direct local network data exchange between desktop and mobile devices without cloud storage intermediaries.
+**From here. To there.**
 
----
+[Open LocalDrop](https://client-taupe-one-79.vercel.app/) · [Portfolio](https://jagansakthivel.github.io/#work)
+
+<a href="https://client-taupe-one-79.vercel.app/"><img src="https://raw.githubusercontent.com/Jagansakthivel/jagansakthivel.github.io/main/public/projects/localdrop-pairing-demo.png" alt="LocalDrop pairing workspace with inert demonstration QR and PIN" width="760"></a>
+
+A browser-based alternative to sending files through cloud storage. Pair two devices, approve the incoming transfer, and share directly over a WebRTC data channel when network conditions allow.
+
+| What matters | Implementation |
+| --- | --- |
+| Pairing | QR code or four-digit PIN |
+| Transfer | Files, ZIP folders, clipboard and recorded voice memos |
+| Integrity | SHA-256 verification and native Save As where supported |
+| Infrastructure | Cloudflare Workers, SQLite Durable Objects, WebSocket Hibernation |
+
+## Try it on two devices
+
+1. Open the live app on two devices connected to the same Wi-Fi.
+2. Pair using the displayed PIN or QR code.
+3. Select a sample file, approve the transfer on the receiver and save it.
+
+The screenshot uses an inert demonstration session. It is not a live pairing code.
 
 ## Features
 
