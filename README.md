@@ -2,9 +2,9 @@
 
 **From here. To there.**
 
-[Open LocalDrop](https://client-taupe-one-79.vercel.app/) · [Portfolio](https://jagansakthivel.github.io/#work)
+[Open LocalDrop](https://localdrop-app.vercel.app/) · [Portfolio](https://jagansakthivel.github.io/#work)
 
-<a href="https://client-taupe-one-79.vercel.app/"><img src="https://raw.githubusercontent.com/Jagansakthivel/jagansakthivel.github.io/main/public/projects/localdrop-pairing-demo.png" alt="LocalDrop pairing workspace with inert demonstration QR and PIN" width="760"></a>
+<a href="https://localdrop-app.vercel.app/"><img src="https://raw.githubusercontent.com/Jagansakthivel/jagansakthivel.github.io/main/public/projects/localdrop-pairing-demo.png" alt="LocalDrop pairing workspace with inert demonstration QR and PIN" width="760"></a>
 
 A browser-based alternative to sending files through cloud storage. Pair two devices, approve the incoming transfer, and share directly over a WebRTC data channel when network conditions allow.
 
