@@ -4,7 +4,7 @@
 
 [Open LocalDrop](https://localdrop-app.vercel.app/) · [Portfolio](https://jagansakthivel.github.io/#work)
 
-<a href="https://localdrop-app.vercel.app/"><img src="https://raw.githubusercontent.com/Jagansakthivel/jagansakthivel.github.io/main/public/projects/localdrop-pairing-demo.png" alt="LocalDrop pairing workspace with inert demonstration QR and PIN" width="760"></a>
+<a href="https://localdrop-app.vercel.app/"><img src="docs/screenshots/localdrop-pairing-demo.png" alt="LocalDrop pairing workspace with inert demonstration QR and PIN" width="760"></a>
 
 A browser-based alternative to sending files through cloud storage. Pair two devices, approve the incoming transfer, and share directly over a WebRTC data channel when network conditions allow.
 
@@ -28,7 +28,7 @@ The screenshot uses an inert demonstration session. It is not a live pairing cod
 - **Device Pairing**: Pair devices across local Wi-Fi networks, subnets, or mobile hotspots via a 4-digit PIN or scanned QR code with automatic query parameter connection (`?pin=XXXX`).
 - **AirDrop-Style Incoming Transfer Dialog**: Bespoke animated modal card on desktop and slide-up sheet on mobile showing sender/receiver device types, file preview, byte size, and keyboard-accessible Accept/Decline actions.
 - **Save to Location**: Native destination folder and filename selection using the File System Access API (`showSaveFilePicker()`) with SHA-256 byte-for-byte stream verification and seamless fallback to standard browser downloads.
-- **Direct P2P File Streaming**: Direct device-to-device transfers over WebRTC DataChannels (`RTCDataChannel`) with 64KB chunking for streaming files of any format or size.
+- **Direct P2P File Streaming**: Direct device-to-device transfers over WebRTC DataChannels (`RTCDataChannel`) with 64KB chunking for streaming files in chunks.
 - **Folder Transfers**: Recursive directory selection automatically compressed into a single ZIP archive client-side before transfer.
 - **Two-Way Live Clipboard**: Instant text and link transmission between paired desktop and mobile browsers.
 - **Voice Memos**: In-browser voice audio recording using the MediaRecorder API, staged and transferred as an audio file.
@@ -199,8 +199,8 @@ LocalDrop is architected for zero-cost deployment with instant edge wake-ups. Th
 
 - **Frontend**: Hosted on Vercel's global edge network (free tier).
 - **Backend**: Hosted on Cloudflare Workers using SQLite-backed Durable Objects with WebSocket Hibernation API (free tier).
-- **Zero Cold Start**: Unlike container-based free tiers that sleep after 15 minutes, Cloudflare Workers and hibernated Durable Objects wake up instantly in sub-milliseconds with 0 waiting time.
-- **Data Transfer**: 99% of file and text data travels directly peer-to-peer via WebRTC DataChannels, consuming zero server relay bandwidth under healthy network conditions.
+- **Zero Cold Start**: Unlike container-based free tiers that sleep after 15 minutes, Cloudflare Workers and hibernated Durable Objects can resume without a conventional container cold start.
+- **Data Transfer**: File and text data can travel directly peer-to-peer via WebRTC DataChannels, consuming zero server relay bandwidth under healthy network conditions.
 
 ---
 
@@ -328,8 +328,8 @@ Reference files are provided at `client/.env.example` and `server/tsconfig.json`
 ## Author & Attribution
 
 Designed and built by **Jagan**:
-- **LinkedIn**: [Jagan Sakthivel](https://www.linkedin.com/in/jagan-sakthivel-dev/?utm_source=chatgpt.com)
-- **GitHub**: [Jagansakthivel](https://github.com/Jagansakthivel?utm_source=chatgpt.com)
+- **LinkedIn**: [Jagan Sakthivel](https://www.linkedin.com/in/jagan-sakthivel-dev/)
+- **GitHub**: [Jagansakthivel](https://github.com/Jagansakthivel)
 
 ---
 
