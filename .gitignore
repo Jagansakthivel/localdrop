@@ -39,3 +39,6 @@ pnpm-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Generated repository exports
+repomix-output.xml

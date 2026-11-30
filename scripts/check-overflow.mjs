@@ -10,6 +10,7 @@
 
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'node:url';
 
 // Local inline implementation of formatFilename for the standalone CLI runner
 function formatFilename(filename, maxLength = 36) {
@@ -38,7 +39,7 @@ console.log('LOCALDROP MOBILE RESPONSIVENESS & OVERFLOW VALIDATION');
 console.log('=====================================================\n');
 
 // 1. Verify CSS Rules directly from source stylesheets
-const rootDir = '/home/jagan/localdrop';
+const rootDir = fileURLToPath(new URL('../', import.meta.url));
 const localdropCssPath = path.resolve(rootDir, 'client/src/localdrop.css');
 const chromeCssPath = path.resolve(rootDir, 'client/src/components/localdrop-chrome.css');
 const motionCssPath = path.resolve(rootDir, 'client/src/motion.css');

@@ -7,7 +7,7 @@ import {
   saveReceivedFile,
   computeFileSha256,
   type SaveFileHandle,
-} from './client/src/utils/saveReceivedFile.js';
+} from '../client/src/utils/saveReceivedFile.js';
 
 let passed = 0;
 let failed = 0;
