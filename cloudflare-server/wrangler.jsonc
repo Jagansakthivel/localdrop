@@ -21,8 +21,8 @@
     }
   ],
   "vars": {
-    "ALLOWED_ORIGINS": "https://client-taupe-one-79.vercel.app",
-    "TURN_ALLOWED_ORIGINS": "https://client-taupe-one-79.vercel.app"
+    "ALLOWED_ORIGINS": "https://client-taupe-one-79.vercel.app,https://localdrop-app.vercel.app",
+    "TURN_ALLOWED_ORIGINS": "https://client-taupe-one-79.vercel.app,https://localdrop-app.vercel.app"
   },
   "observability": {
     "enabled": true
